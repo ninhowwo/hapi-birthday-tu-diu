@@ -1,0 +1,20 @@
+QUÀ SINH NHẬT MẸ — Năm 2026 của Mẹ
+==================================
+
+Thư mục này chứa toàn bộ game:
+  index.html   – code game (sửa chữ trong khối NOI_DUNG ở đầu file)
+  fonts/       – phông chữ
+  images/      – ảnh (album, tin nhắn, chuyển khoản, bìa video, hộp quà, nơ, tàu)
+  sounds/      – nhạc nền + tiếng gõ phím
+  videos/      – 4 video lời chúc
+  server.js    – máy chủ nhỏ để chạy thử trên máy tính (không bắt buộc)
+
+CÁCH CHẠY THỬ TRÊN MÁY TÍNH
+  Cần cài Node.js, rồi mở cửa sổ lệnh trong thư mục này và gõ:
+      node server.js
+  Sau đó mở trình duyệt vào:  http://localhost:3000
+  (Mở thẳng file index.html bằng cách bấm đúp có thể không phát được video/nhạc.)
+
+ĐƯA LÊN MẠNG CHO MẸ XEM
+  Tải cả thư mục lên một dịch vụ web tĩnh bất kỳ
+  (ví dụ Netlify Drop, GitHub Pages, Vercel) rồi gửi link cho mẹ.
